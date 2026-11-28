@@ -25,8 +25,8 @@ A selection of projects presented on the portfolio:
 
 | Project | Description | Technologies |
 |---|---|---|
-| Raad — Delivery Platform | Ongoing academic project with mobile and web applications backed by an API. | Kotlin, React Native, Angular, FastAPI, Firebase |
-| Vesta — Real-Estate Rental App | Rental listing application developed in Flutter and React Native, using a shared Firebase backend. | Flutter, React Native, Firebase, OpenStreetMap |
+| Raad — Delivery Platform | Fully functional delivery platform with two mobile apps and two web apps served by a Node.js backend. | Kotlin, React Native, HTML, CSS, JavaScript, Node.js, MongoDB |
+| Vesta — Real-Estate Rental App | Rental listing application built in Flutter and React Native on a shared Firebase backend, live on the [Google Play Store](https://play.google.com/store/apps/details?id=com.vesta.flutterapp). | Flutter, React Native, Firebase, OpenStreetMap |
 | LeakLens | Water-consumption analysis prototype that flags possible hidden leaks and explains its findings. | Flutter, FastAPI, MongoDB, HTML, CSS, JavaScript |
 | Innera — Community Platform | Private community application with posts, comments, profiles, administration, workflow automation, and an AI assistant. | Angular, Firebase, Make.com |
 | E-commerce Website | Full-stack shopping application with product, authentication, and cart flows. | Angular, Spring Boot, PostgreSQL, Redis |
